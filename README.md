@@ -1,10 +1,10 @@
-# 🏎️ Formula 1 Race Analytics Dashboard
+# Formula 1 Race Analytics Dashboard
 
-## 📸 Dashboard Preview
+## Dashboard Preview
 
 ![Formula 1 Dashboard](Assets/dashboard.png)
 
-## 📌 Project Overview
+## Project Overview
 
 The **Formula 1 Race Analytics Dashboard** is an interactive Power BI dashboard designed to analyze historical Formula 1 racing data. The dashboard provides insights into drivers, constructors (teams), races, points, and nationality distributions through visually appealing and interactive charts.
 
@@ -12,7 +12,7 @@ The goal of this project is to transform raw Formula 1 race data into meaningful
 
 ---
 
-## 🎯 Objectives
+## Objectives
 
 * Analyze Formula 1 historical race data.
 * Identify top-performing drivers and constructors.
@@ -22,7 +22,7 @@ The goal of this project is to transform raw Formula 1 race data into meaningful
 
 ---
 
-## 📊 Dashboard Features
+## Dashboard Features
 
 ### KPI Cards
 
@@ -33,19 +33,19 @@ The goal of this project is to transform raw Formula 1 race data into meaningful
 
 ### Visualizations
 
-#### 🏁 Top 10 Drivers by Points
+#### Top 10 Drivers by Points
 
 Displays the highest-scoring drivers in Formula 1 history.
 
-#### 🏎️ Top 10 Teams by Points
+#### Top 10 Teams by Points
 
 Shows the constructors with the highest accumulated points.
 
-#### 🌍 Team Nationality Distribution
+#### Team Nationality Distribution
 
 Donut chart representing the distribution of Formula 1 nationalities.
 
-#### 🎨 Custom Dashboard Design
+#### Custom Dashboard Design
 
 * Dark racing-themed interface
 * Formula 1 branding
@@ -55,7 +55,7 @@ Donut chart representing the distribution of Formula 1 nationalities.
 
 ---
 
-## 🗂 Dataset Used
+## Dataset Used
 
 The dashboard was built using Formula 1 historical datasets(1950 - 2024) containing:
 
@@ -92,7 +92,7 @@ The dashboard was built using Formula 1 historical datasets(1950 - 2024) contain
 
 ---
 
-## 🛠 Tools & Technologies
+## Tools & Technologies
 
 * Power BI Desktop
 * DAX (Data Analysis Expressions)
@@ -102,7 +102,7 @@ The dashboard was built using Formula 1 historical datasets(1950 - 2024) contain
 
 ---
 
-## 📈 Key DAX Measures
+## Key DAX Measures
 
 ### Total Drivers
 
@@ -155,7 +155,7 @@ DISTINCTCOUNT(Drivers[driverId])
 
 ---
 
-## 🔗 Data Model
+## Data Model
 
 The dashboard uses a relational model with the following relationships:
 
@@ -167,7 +167,7 @@ Relationships were created using primary and foreign keys to enable accurate agg
 
 ---
 
-## 📷 Dashboard Preview
+## Dashboard Preview
 
 ### Main Dashboard
 
@@ -181,7 +181,7 @@ Features:
 
 ---
 
-## 🚀 Future Enhancements
+## Future Enhancements
 
 * Year-wise race trend analysis
 * Driver performance comparison
@@ -192,7 +192,7 @@ Features:
 
 ---
 
-## 📚 Learning Outcomes
+## Learning Outcomes
 
 Through this project, I gained hands-on experience in:
 
@@ -205,8 +205,8 @@ Through this project, I gained hands-on experience in:
 
 ---
 
-## 🏆 Conclusion
+## Conclusion
 
 This dashboard demonstrates how Power BI can be used to convert raw Formula 1 racing data into actionable insights through effective data modeling, DAX calculations, and visually engaging analytics.
 
-> **Driven by Speed. Defined by Data.** 🏎️📊
+> **Driven by Speed. Defined by Data.**
