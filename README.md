@@ -6,7 +6,7 @@
 
 ## Project Overview
 
-The **Formula 1 Race Analytics Dashboard** is an interactive Power BI dashboard designed to analyze historical Formula 1 racing data. The dashboard provides insights into drivers, constructors (teams), races, points, and nationality distributions through visually appealing and interactive charts.
+The **Formula 1(F1) Race Analytics Dashboard** is an interactive Power BI dashboard designed to analyze historical Formula 1 racing data. The dashboard provides insights into drivers, constructors (teams), races, points, and nationality distributions through visually appealing and interactive charts.
 
 The goal of this project is to transform raw Formula 1 race data into meaningful insights using Power BI's data modeling, DAX calculations, and visualization capabilities.
 
